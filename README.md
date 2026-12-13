@@ -6,7 +6,7 @@
 </p>
 
 - 🇸🇬 I'm a Ph.D. Student & Research Engineer at [Singapore Management University](https://www.smu.edu.sg/), supervised by Prof. David Lo.
-- :sparkles: I received my master's degree from the [University of Science and Technology of China](https://www.ustc.edu.cn/).
+- 🇨🇳 I received my master's degree from the [University of Science and Technology of China](https://www.ustc.edu.cn/).
 - 💻 My research interests include **AI for Software Engineering and Security**, especially **LLM/agent-powered binary reverse engineering and software vulnerability detection**.
 - 🤝 How to reach me: **shangxw@mail.ustc.edu.cn**, **xwshang@smu.edu.sg**
 
